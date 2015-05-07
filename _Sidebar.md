@@ -1,1 +1,5 @@
-TO DO: To implement a custom side bar
+[**Home**](https://github.com/vinaypalakkode/Road-Crack-Detection/wiki)  
+[**Set Up**](https://github.com/vinaypalakkode/Road-Crack-Detection/wiki/Getting-Started)  
+[**Bag of Textons**](https://github.com/vinaypalakkode/Road-Crack-Detection/wiki/BoW-Engine)  
+[**Super Pixels**](https://github.com/vinaypalakkode/Road-Crack-Detection/wiki/BoW-SLIC)  
+[**Road Mask**](https://github.com/vinaypalakkode/Road-Crack-Detection/wiki/GP-Mask-Extraction)  
